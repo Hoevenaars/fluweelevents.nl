@@ -339,3 +339,6 @@ insert into public.website_sections (sleutel, waarde) values
   ('hero_intro', E'We vertalen jouw merk, ambitie of idee naar een eventconcept met een eigen doel, energie en identiteit.\n\nVan creatieve richting tot volledige realisatie. Eén sterk concept, persoonlijk geregisseerd en tot leven gebracht in elk onderdeel.'),
   ('contact_titel', 'Een idee, ambitie of moment in gedachten?')
 on conflict (sleutel) do nothing;
+
+-- Admin login lockout, pogingen en audit: zie migration-008-admin-login-lockout.sql
+-- Lockouts gelden per IP, nooit per account.

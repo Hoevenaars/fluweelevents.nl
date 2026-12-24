@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "test": "node --test admin/routes.test.js lib/admin-host.test.js lib/project-calc.test.js lib/project-costs.test.js",
+    "test": "node --test admin/routes.test.js lib/admin-host.test.js lib/project-calc.test.js lib/project-costs.test.js lib/client-ip.test.js lib/login-guard.test.js lib/admin-api-auth.test.js",
     "start": "node .cursor/dev-server.mjs"
   },
   "dependencies": {
